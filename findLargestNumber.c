@@ -36,7 +36,7 @@ int main()
             }
         }
     }
-    printf("\nLargest number is :%d %d %d \n", max1, max2, max3);
+    printf("\nEven Largest number is :%d %d %d \n", max1, max2, max3);
     int even_max1 = -1;
     int even_max2 = -1;
     int even_max3 = -1;
@@ -62,7 +62,7 @@ int main()
             }
         }
     }
-    printf("\nlargest number are : %d %d %d", even_max1, even_max2, even_max3);
+    printf("\n Odd largest number are : %d %d %d", even_max1, even_max2, even_max3);
 
     return 0;
 }
