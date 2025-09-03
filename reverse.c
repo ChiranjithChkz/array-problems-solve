@@ -1,5 +1,5 @@
 #include <stdio.h>
-void reverse(int arr[])
+void function(int arr[])
 {
     int i = 0;
     int j = 4;
@@ -11,14 +11,15 @@ void reverse(int arr[])
         i++;
         j--;
     }
+    return;
 }
 int main()
 {
-    int arr[5] = {1, 2, 3, 4, 5};
-    reverse(arr);
+    int arr[5] = {50, 304, 303, 34, 30};
+    function(arr);
     for (int i = 0; i < 5; i++)
     {
-        printf("%d ", arr[i]);
+        printf("%d\n", arr[i]);
     }
     return 0;
 }
